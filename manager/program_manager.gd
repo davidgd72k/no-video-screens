@@ -9,6 +9,10 @@ func _ready() -> void:
 	
 	if sample_mode:
 		sample_timer.start()
+	
+	var current_scene = get_tree().current_scene
+	if current_scene.has_node("AnimationPlayer"):
+		(current_scene.get_node("AnimationPlayer") as AnimationPlayer).play("default")
 
 func _process(delta: float) -> void:
 	# Close program when press ESC key.
