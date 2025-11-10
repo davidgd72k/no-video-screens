@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://c8s5kvud5f7lw"]
+
+[ext_resource type="Script" uid="uid://b7f6pm6sv5rqm" path="res://manager/program_manager.gd" id="1_y30hb"]
+
+[node name="ProgramManager" type="Node"]
+script = ExtResource("1_y30hb")
+sample_mode = true
+
+[node name="SampleTimer" type="Timer" parent="."]
+wait_time = 3.0
+one_shot = true
